@@ -20,10 +20,11 @@ Built on [NVIDIA Cosmos-Framework](docs/cosmos_framework_readme.md).
 
 **Paper:** [arXiv](https://arxiv.org/abs/2609.22762) &nbsp;&nbsp; **Project page:** [ffengc.github.io/drivereferee](https://ffengc.github.io/drivereferee/)
 
-> **Checkpoints coming soon.**
+**Checkpoints:** [Hugging Face](https://huggingface.co/Fungshing/DriveReferee) (base policy, distilled policy, and the navtest trajectories behind the reported scores)
 
 ## News & Updates
 
+- [2026-12-27] Checkpoints released on [Hugging Face](https://huggingface.co/Fungshing/DriveReferee).
 - [2026-10-08] Code released.
 - [2026-09-19] Paper released on [arXiv](https://arxiv.org/abs/2609.22762).
 - [2026-09-15] Submitted to ICRA 2027.
